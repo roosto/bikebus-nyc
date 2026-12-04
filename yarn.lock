@@ -1783,10 +1783,12 @@ node-options-to-argv@^1.0.0:
   resolved "https://registry.yarnpkg.com/node-options-to-argv/-/node-options-to-argv-1.0.0.tgz#49593dd36c942277ced7155dcbe11cbfc4537b45"
   integrity sha512-99rLlP+Cn/FsSV9kjpk2UmF2Ltmrpv/L9U7fUfws/MVXkeZWPpPDsQkMr79qCvSF/oTKVVJBTm5sHzmK2j6IIg==
 
-node-persist@^3.1.0:
-  version "3.1.3"
-  resolved "https://registry.yarnpkg.com/node-persist/-/node-persist-3.1.3.tgz#41e77a375fc56eeabb86cd02553cfc5e75b0ed6b"
-  integrity sha512-CaFv+kSZtsc+VeDRldK1yR47k1vPLBpzYB9re2z7LIwITxwBtljMq3s8VQnnr+x3E8pQfHbc5r2IyJsBLJhtXg==
+node-persist@^4.0.4:
+  version "4.0.4"
+  resolved "https://registry.yarnpkg.com/node-persist/-/node-persist-4.0.4.tgz#8cc4f526f8d9dc69c6c47e886528efa612115f0f"
+  integrity sha512-8sPAz/7tw1mCCc8xBG4f0wi+flHkSSgQeX998iQ75Pu27evA6UUWCjSE7xnrYTg2q33oU5leJ061EKPDv6BocQ==
+  dependencies:
+    p-limit "^3.1.0"
 
 nopt@^9.0.0:
   version "9.0.0"
@@ -1878,7 +1880,7 @@ opener@^1.5.2:
   resolved "https://registry.yarnpkg.com/opener/-/opener-1.5.2.tgz#5d37e1f35077b9dcac4301372271afdeb2a13598"
   integrity sha512-ur5UIdyw5Y7yEj9wLzhqXiy6GZ3Mwx0yGI+5sMn2r0N0v3cKJvUmFH5yPP+WXh9e0xfyzyJX95D8l088DNFj7A==
 
-p-limit@^3.0.2:
+p-limit@^3.0.2, p-limit@^3.1.0:
   version "3.1.0"
   resolved "https://registry.yarnpkg.com/p-limit/-/p-limit-3.1.0.tgz#e1daccbe78d0d1388ca18c64fea38e3e57e3706b"
   integrity sha512-TYOanM3wGwNGsZN2cVTYPArw454xnXj5qmWF1bEoAc4+cU/ol7GVh7odevjp1FNHduHc3KZMcFduxU5Xc6uJRQ==
