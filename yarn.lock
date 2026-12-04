@@ -1238,10 +1238,10 @@ function-loop@^4.0.0:
   resolved "https://registry.yarnpkg.com/function-loop/-/function-loop-4.0.0.tgz#12c57cfb9fe08f77532e8b1357242aca2a02c858"
   integrity sha512-f34iQBedYF3XcI93uewZZOnyscDragxgTK/eTvVB74k3fCD0ZorOi5BV9GS4M8rz/JoNi0Kl3qX5Y9MH3S/CLQ==
 
-geolib@^3.3.4:
-  version "3.3.14"
-  resolved "https://registry.yarnpkg.com/geolib/-/geolib-3.3.14.tgz#1ecba6b9cdbe7da65150d8b06fc9633b157971c5"
-  integrity sha512-uQ1772h3OjhWvL/HhSRZTMjBKIKoc4wFksLDqzqOkuG/2TgBbTwFamU0Disx3sNFk/BOweHyhKoVaYDuLIpsxQ==
+geolib@^4.0.2:
+  version "4.0.2"
+  resolved "https://registry.yarnpkg.com/geolib/-/geolib-4.0.2.tgz#56f1824e1d5b01ad69a30c85f3eff457f5026f5e"
+  integrity sha512-QvBQvSO03XO8TV+/Dk6UOgAolqZlXDOs2ebvLg6Qd6WDulbpdcutjYLXo90GzUjF2rr7NAZMENk+MAKHjShoVw==
 
 get-caller-file@^2.0.5:
   version "2.0.5"

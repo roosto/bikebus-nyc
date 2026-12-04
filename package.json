@@ -30,7 +30,7 @@
     "express"
   ],
   "devDependencies": {
-    "geolib": "^3.3.4",
+    "geolib": "^4.0.2",
     "tap": "^21.8.1"
   },
   "resolutions": {
